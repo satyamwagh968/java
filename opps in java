@@ -1,0 +1,39 @@
+class pen{
+    String colour;
+    String type;
+
+
+    public void writr(){
+        System.out.println("writing something");
+    }
+        public void printcolour() {
+            System.out.println(this.colour);
+        }
+        public void printtype(){
+            System.out.println(this.type);
+        }
+
+}
+public class opps {
+
+    public static void main(String[] args) {
+        
+    
+    pen pen1 = new pen();
+    pen1.colour="red";
+    pen1.type="boll";
+
+
+    pen pen2 = new pen();
+    pen2.colour="black";
+    pen2.type="gel";
+
+        pen1.printcolour();
+        pen2.printcolour();
+        pen1.printtype();
+        pen2.printtype();
+
+    // pen1.writr();    
+}
+}
+
