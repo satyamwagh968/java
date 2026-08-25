@@ -1,0 +1,34 @@
+import java.util.Scanner;
+import java.util.Random;
+
+public class rockpapersessior {
+    public static void main(String[] args) {
+
+        // 0 = rock
+        // 1 = paper
+        // 2 = sessior
+        
+        Scanner sc = new Scanner(System.in);
+        System.out.println("0 rock , 1 paper , 2 sessior ");
+        int userinput = sc.nextInt();
+
+
+        Random rd = new Random();
+        int computerinput = rd.nextInt(    3);
+
+        if(userinput==computerinput){
+            System.out.println("match is drown");
+        }
+        else
+            if(userinput==0 && computerinput==2|| userinput==1 && computerinput==0 || userinput==2 && computerinput==1){
+                System.out.println("you win....||");
+            }
+        
+
+            else {
+                System.out.println("computer win....||");
+            }
+            System.out.println("computer choice " + computerinput);
+    }
+    
+}
