@@ -1,0 +1,45 @@
+public class Bankaccount {
+    private long accauntno;
+    private double balance;
+
+    public void deposite(double amount){
+            if(amount>0){
+                balance += amount;
+                System.out.println("amount deposite succesfully "+amount);
+            }else{
+                System.out.println("envalid amount");
+            }
+    }
+    public void widthrawal(double amount){
+            if(amount>0 && amount <=balance){
+                balance -= amount;
+                System.out.println("amount widthrawal succesfully "+amount);
+
+            }else{
+                System.out.println("envalid input");
+            }
+               
+    }
+     public long getaccauntno(long accauntno){
+                    return accauntno;
+                }
+                public void setaccountno(long accauntno){
+                    this.accauntno = accauntno;
+                }
+    public double getbalance(){
+                    return balance;
+                }
+                public void setbalance(Double balance){
+                    this.balance = balance;
+                }
+
+
+    public static void main(String[] args) {
+        Bankaccount bankaccount = new Bankaccount();
+        bankaccount.setaccountno(51355425);
+        bankaccount.deposite(-44);
+        bankaccount.deposite(1500);
+        bankaccount.widthrawal(500);
+        System.out.println(bankaccount.getbalance());
+    }
+}
