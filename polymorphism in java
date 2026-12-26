@@ -1,0 +1,22 @@
+class persion{          //class 1st
+
+
+    void role()         //methods
+    {
+        System.out.println("hie I am a persion");
+    }
+}
+
+class father extends persion{       // class 2nd
+    @Override void role(){          // method override
+        System.out.println("hye I am a father");
+    }
+
+}
+class test{                         // class 3rd 
+    public static void main(String[] args) { // main method
+        persion p1 = new father();          // obj and memory allocation
+
+        p1.role();   // method call and print
+    }
+}
