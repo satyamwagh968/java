@@ -1,0 +1,21 @@
+abstract class Vehical {
+        abstract void start();
+   
+   
+        void stop(){
+        System.out.println("Stop a car");
+    }
+}
+ class car extends Vehical{
+        @Override 
+        void start(){
+                System.out.println("start a car");
+        }   
+    }
+public class test{
+            public static void main(String[] args) {
+                Vehical v1 = new car();
+                v1.start();
+                v1.stop();
+            }
+        }
