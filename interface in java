@@ -1,0 +1,46 @@
+interface add
+{
+    int add(int a , int b);
+}
+
+interface sub
+{
+    int sub(int a , int b);
+}
+interface mul
+{
+    int mul(int a , int b);
+}
+interface div
+{
+    int div(int a , int b);
+}
+
+class calcuator implements add,sub,mul,div
+{
+    public int add(int a , int b){
+        return a+b;
+    }
+    public int sub(int a , int b){
+        return a-b;
+    }
+     public int mul(int a , int b){
+        return a*b;
+    }
+     public int div(int a , int b){
+        return a/b;
+    }
+}
+
+
+public class Test
+{
+    public static void main(String[] args) {
+        calcuator obj = new calcuator();
+
+        System.out.println("addition is: - "+ obj.add(2, 1));
+        System.out.println("substraction is : - " + obj.sub(2, 1));
+        System.out.println("multipcation is : - " + obj.mul(2, 1));
+        System.out.println("division is : - " + obj.div(2, 1));
+    }
+}
